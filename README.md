@@ -1,5 +1,3 @@
-# Udemy Sergii Demianchuk. Source files for the Udemy course
-
 ## Setup
 
 1. Install docker according to your's operating system: https://docs.docker.com/engine/install/
@@ -21,6 +19,7 @@ docker exec -it udemy_python_app flake8
 
 ### How to run tests
 docker exec -it udemy_python_app pytest -s
+
 
 ### How to work with terraform
 terraform init
