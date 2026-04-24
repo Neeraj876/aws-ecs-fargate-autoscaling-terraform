@@ -1,0 +1,19 @@
+version: '3'
+
+services:
+    udemy_python_app:
+        build:
+            context: .
+        ports:
+          - 5000:5000
+        container_name: "udemy_python_app"
+        volumes:
+            - ./api/:/app/api
+            - ./tests/:/app/tests
+        environment:
+            AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+            AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
+            AWS_DEFAULT_REGION: ${AWS_DEFAULT_REGION}
+            MODE_TYPE: "command"
+        
+
